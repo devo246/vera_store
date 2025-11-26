@@ -1,0 +1,115 @@
+/* Small screen (mobile) */
+@media (max-width: 480px) {
+    .burger {
+        width: 30px;
+        height: 23px;
+    }
+
+    .burger input:checked~span:nth-of-type(3) {
+        position: absolute;
+        top: 22px;
+        left: 4px;
+    }
+
+    header .container .icons {
+        right: 53px !important;
+    }
+
+    header .container .logo a {
+        font-size: 25px;
+    }
+
+    .features .container .parent {
+        justify-content: center;
+    }
+
+    .contact .container form div {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 767px) {
+    header {
+        position: sticky;
+        z-index: 1000;
+    }
+
+    .active {
+        color: white !important;
+    }
+
+    header .container nav {
+        opacity: 0;
+        width: 0;
+        min-height: 70vh;
+        position: absolute;
+        right: 0;
+        top: 100%;
+        background-color: #717fe0;
+        z-index: 100;
+        box-shadow: rgba(99, 99, 99, 0.1) 0px 10px 11px -2px;
+        padding-bottom: 25px;
+        transition: all .4s linear;
+        padding-bottom: 30px;
+        overflow-x: hidden;
+    }
+
+    header .container nav ul {
+        flex-direction: column;
+        padding-top: 15px;
+    }
+
+    header .container nav ul li a {
+        display: block;
+        padding: 10px;
+        color: white;
+        font-size: 16px;
+        border-bottom: 1px solid rgba(231, 231, 231, 0.699);
+    }
+
+    header .container nav ul li a:hover {
+        color: white;
+    }
+
+    /* أيقونة القائمة */
+    header .container .burger {
+        display: block;
+        cursor: pointer;
+        order: 3;
+    }
+
+    .burger:has(input:checked) ~ nav {
+        opacity: 1;
+        width: 100%;
+    }
+
+    header .container .icons {
+        position: absolute;
+        right: 70px;
+    }
+
+    .contact .container form {
+        width: 90%;
+    }
+}
+
+/* Medium screen (tablets) */
+@media (min-width: 768px) {
+    .container {
+        width: 750px;
+    }
+}
+
+/* Large screen (labtop) */
+@media (min-width: 992px) {
+    .container {
+        width: 970px;
+    }
+}
+
+/* X-Large screen (computer) */
+@media (min-width: 1200px) {
+    .container {
+        width: 1170px;
+    }
+}

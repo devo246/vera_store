@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="icon" type="image/x-icon" href="images/icon (2).png">
+    <!-- AOS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- animate -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+    <title>Vera Store</title>
+</head>
+
+<body>
+    <!-- header -->
+    <header>
+        <div class="container">
+            <!-- logo -->
+            <div class="logo">
+                <a href="index.html"><strong>Vera </strong>Store</a>
+            </div>
+
+            <!-- check input -->
+            <!-- From Uiverse.io by Cevorob -->
+            <label class="burger" for="burger">
+                <input type="checkbox" id="burger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
+            <!-- nav links -->
+            <nav>
+                <ul>
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#shop_now">Shop</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="icons">
+                <!-- search icon -->
+                <label for="search"><i class="fa-solid fa-magnifying-glass"></i></label>
+
+                <!-- cart icon -->
+                <label for="cart" class="cart"><i class="fa-solid fa-cart-shopping"></i></label>
+                <input type="checkbox" id="cart">
+            </div>
+        </div>
+    </header>
+
+    <!-- search_modal -->
+    <input type="checkbox" id="search">
+    <div class="search_modal">
+        <div class="box">
+            <button><i class="fa-solid fa-magnifying-glass"></i></button>
+            <input type="text" placeholder="Search...">
+            <label for="search"><i class="fa-solid fa-xmark"></i></label>
+        </div>
+    </div>
+
+    <!-- home section -->
+    <section class="home" id="home">
+        <div class="container">
+            <div class="center">
+                <h1 class="animate__animated animate__fadeInLeft">fashion<br>changing<br>always</h1>
+                <a href="#shop_now"><button class="animate__animated animate__backInUp">shop now</button></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- product_categories -->
+    <section class="product_categories">
+        <div class="container">
+            <div data-aos="fade-up" data-aos-delay="100">
+                <img src="img/gallery/popular1.png" alt="">
+                <div class="overlay">
+                    <a href="#shop_now"><button>shop now</button></a>
+                    <p>glasses</p>
+                </div>
+            </div>
+
+            <div data-aos="fade-up" data-aos-delay="300">
+                <img src="img/gallery/popular3.png" alt="">
+                <div class="overlay">
+                    <a href="#shop_now"><button>shop now</button></a>
+                    <p>jackets</p>
+                </div>
+            </div>
+
+            <div data-aos="fade-up" data-aos-delay="500">
+                <img src="img/gallery/popular2.png" alt="">
+                <div class="overlay">
+                    <a href="#shop_now"><button>shop now</button></a>
+                    <p>watches</p>
+                </div>
+            </div>
+
+            <div data-aos="fade-up" data-aos-delay="700">
+                <img src="img/gallery/popular4.png" alt="">
+                <div class="overlay">
+                    <a href="#shop_now"><button>shop now</button></a>
+                    <p>clothes</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- products -->
+    <section class="shop_now" id="shop_now">
+        <div class="container">
+            <h2>new<br>arrival</h2>
+            <div class="products">
+                <!-- 1 -->
+                <div data-aos="fade-up" data-aos-delay="100">
+                    <img src="img/gallery/arrival1.png" loading="lazy" alt="arrival1">
+                    <a href="#">Knitted Jumper</a>
+                    <p><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i></p>
+                    <p>$ 30.00</p>
+                </div>
+
+                <!-- 2 -->
+                <div data-aos="fade-up" data-aos-delay="300">
+                    <img src="img/gallery/arrival2.png" loading="lazy" alt="arrival2">
+                    <a href="#">Knitted Jumper</a>
+                    <p><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i></p>
+                    <p>$ 30.00</p>
+                </div>
+
+                <!-- 3 -->
+                <div data-aos="fade-up" data-aos-delay="500">
+                    <img src="img/gallery/arrival3.png" loading="lazy" alt="arrival3">
+                    <a href="#">Knitted Jumper</a>
+                    <p><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i></p>
+                    <p>$ 30.00</p>
+                </div>
+
+                <!-- 4 -->
+                <div data-aos="fade-up" data-aos-delay="700">
+                    <img src="img/gallery/arrival4.png" loading="lazy" alt="arrival4">
+                    <a href="#">Knitted Jumper</a>
+                    <p><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i></p>
+                    <p>$ 30.00</p>
+                </div>
+
+                <!-- 5 -->
+                <div data-aos="fade-up" data-aos-delay="300">
+                    <img src="img/gallery/arrival5.png" loading="lazy" alt="arrival5">
+                    <a href="#">Knitted Jumper</a>
+                    <p><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i></p>
+                    <p>$ 30.00</p>
+                </div>
+
+                <!-- 6 -->
+                <div data-aos="fade-up" data-aos-delay="500">
+                    <img src="img/gallery/arrival6.png" loading="lazy" alt="arrival6">
+                    <a href="#">Knitted Jumper</a>
+                    <p><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i></p>
+                    <p>$ 30.00</p>
+                </div>
+
+            </div>
+            <button data-aos="fade-up">show more</button>
+        </div>
+    </section>
+
+    <!-- about -->
+    <section class="about">
+        <div class="container">
+            <div class="center">
+                <h2>collection houses <br>our first-ever</h2>
+                <a href="about.html"><button data-aos="fade-up">about</button></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- established_fact -->
+    <section class="established_fact">
+        <div class="container">
+            <div class="box">
+                <img src="img/gallery/popular-imtes2.png" loading="lazy" alt="imtes2">
+                <div>
+                    <h3>Established fact that by the readable content</h3>
+                    <button>read more</button>
+                </div>
+            </div>
+
+            <div class="box">
+                <img src="img/gallery/popular-imtes1.png" loading="lazy" alt="imtes1">
+                <div>
+                    <h3>Established fact that by the readable content</h3>
+                    <button>read more</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- features -->
+    <div class="features">
+        <div class="container">
+            <div class="parent">
+                <div>
+                    <i class="fa-solid fa-truck"></i>
+                    <p>Fast & Free Delivery</p>
+                    <small>Free delivery on all orders</small>
+                </div>
+
+                <div>
+                    <i class="fa-solid fa-headset"></i>
+                    <p>24/7 Customer Support</p>
+                    <small>We're here to help anytime</small>
+                </div>
+
+                <div>
+                    <i class="fa-solid fa-shield-alt"></i>
+                    <p>Secure Payment</p>
+                    <small>100% secure payment methods</small>
+                </div>
+
+                <div>
+                    <i class="fa-solid fa-undo"></i>
+                    <p>Easy Returns</p>
+                    <small>free returns within 30 days</small>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- footer -->
+     <footer>
+        <div class="container">
+            <div class="content">
+                <div class="logo">
+                    <a href="index.html" ><strong>Vera</strong> Store</a>
+                    <span>Suspendisse varius enim in eros elementum tristique. Duis cursus, mi quis viverra ornare, eros dolor interdum nulla.</span>
+                    <div class="social">
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+                </div>
+
+                <div class="links">
+                    <p>Quick links</p>
+                    <a href="#">Image Licensin</a>
+                    <a href="#">Style Guide</a>
+                    <a href="#">Privacy Policy</a>
+                </div>
+
+                <div class="links">
+                    <p>Shop Category</p>
+                    <a href="#">Image Licensin</a>
+                    <a href="#">Style Guide</a>
+                    <a href="#">Privacy Policy</a>
+                </div>
+
+                <div class="links">
+                    <p>Pertners</p>
+                    <a href="#">Image Licensin</a>
+                    <a href="#">Style Guide</a>
+                    <a href="#">Privacy Policy</a>
+                </div>
+
+                <div class="links">
+                    <p>Get in touch</p>
+                    <a href="#">0101020202</a>
+                    <a href="#">demo@gmail.com</a>
+                    <a href="#">Egypt, Cairo</a>
+                </div>
+            </div>
+        </div>
+     </footer>
+
+     <article>
+        <div class="container">
+            <div>
+                <p>Copyright ©2025 All rights reserved</p>
+            </div>
+        </div>
+     </article>
+
+
+    <!-- AOS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+</body>
+
+</html>

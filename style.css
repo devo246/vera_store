@@ -1,0 +1,622 @@
+@import url("https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap");
+/* h1 font */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+:root {
+	--text-color: #333333;
+	--hover-color: #717fe0;
+	--product-gray: #d7dbde;
+	--text-gray: #888888;
+}
+
+* {
+	box-sizing: border-box;
+	padding: 0;
+	margin: 0;
+	text-decoration: none;
+	list-style: none;
+	border: none;
+	outline: none;
+	transition: all .2s linear;
+	font-family: "Rubik", serif;
+}
+
+html {
+	scroll-behavior: smooth;
+	font-size: 16px;
+}
+
+.container {
+	padding-left: 15px;
+	padding-right: 15px;
+	margin-left: auto;
+	margin-right: auto;
+}
+
+/* From Uiverse.io by cssbuttons-io */
+button {
+	--color: var(--hover-color);
+	font-family: inherit;
+	display: inline-block;
+	width: 8em;
+	height: 2.9em;
+	line-height: 2.5em;
+	margin: 20px 0;
+	position: relative;
+	cursor: pointer;
+	overflow: hidden;
+	border: 2px solid var(--color);
+	transition: color 0.5s;
+	z-index: 1;
+	font-size: 17px;
+	border-radius: 6px;
+	font-weight: 500;
+	color: var(--color);
+	text-transform: uppercase;
+}
+
+button:before {
+	content: "";
+	position: absolute;
+	z-index: -1;
+	background: var(--color);
+	height: 150px;
+	width: 300px;
+	border-radius: 50%;
+}
+
+button:hover {
+	color: #fff;
+}
+
+button:before {
+	top: 100%;
+	left: 100%;
+	transition: all 0.7s;
+}
+
+button:hover:before {
+	top: -30px;
+	left: -30px;
+}
+
+button:active {
+	scale: .9;
+	transition: background 0s;
+}
+
+h2 {
+	font-family: "Playfair Display", serif;
+	text-align: center;
+	font-size: clamp(2rem, 5vw, 3rem);
+	text-transform: uppercase;
+}
+
+.center {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+}
+
+section:not(.home) {
+	padding: 30px 0;
+}
+
+.active {
+	color: var(--hover-color) !important;
+}
+
+/* header */
+header {
+	width: 100%;
+	position: sticky;
+	top: 0;
+	right: 0;
+	left: 0;
+	background-color: white;
+	box-shadow: rgba(0, 0, 0, 0.15) 1.95px 1.95px 2.6px;
+	z-index: 100;
+	padding: 20px 0;
+}
+
+/* header container */
+header .container {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+/* header logo */
+header .container .logo a strong {
+	color: var(--hover-color);
+	font-family: "Playfair Display", serif;
+}
+
+header .container .logo a {
+	display: block;
+	font-size: 30px;
+	color: var(--text-color);
+	font-family: "Playfair Display", serif;
+}
+
+header .container .logo a:hover {
+	scale: .9;
+}
+
+/* header check input */
+/* From Uiverse.io by Cevorob */
+.burger {
+	position: relative;
+	width: 35px;
+	height: 25px;
+	background: transparent;
+	cursor: pointer;
+	display: none;
+}
+
+.burger input,
+input[type="checkbox"] {
+	display: none;
+}
+
+.burger span {
+	display: block;
+	position: absolute;
+	height: 4px;
+	width: 100%;
+	background: black;
+	border-radius: 9px;
+	opacity: 1;
+	left: 0;
+	transform: rotate(0deg);
+	transition: 0.25s ease-in-out;
+}
+
+.burger span:nth-of-type(1) {
+	top: 0px;
+	transform-origin: left center;
+}
+
+.burger span:nth-of-type(2) {
+	top: 50%;
+	transform: translateY(-50%);
+	transform-origin: left center;
+}
+
+.burger span:nth-of-type(3) {
+	top: 100%;
+	transform-origin: left center;
+	transform: translateY(-100%);
+}
+
+.burger input:checked~span:nth-of-type(1) {
+	transform: rotate(45deg);
+	top: 0px;
+	left: 4px;
+}
+
+.burger input:checked~span:nth-of-type(2) {
+	width: 0%;
+	opacity: 0;
+}
+
+.burger input:checked~span:nth-of-type(3) {
+	transform: rotate(-45deg);
+	top: 25px;
+	left: 4px;
+}
+
+/* header nav ul */
+header .container nav ul {
+	display: flex;
+	justify-content: space-between;
+}
+
+/* header nav links */
+header .container nav ul li {
+	padding: 0 15px;
+}
+
+header .container nav ul li a {
+	color: black;
+	font-size: 16px;
+}
+
+header .container nav ul li a:hover {
+	color: var(--hover-color);
+}
+
+header .container .icons i {
+	cursor: pointer;
+	font-size: 20px;
+	padding-left: 10px;
+}
+
+header .container .icons i:hover, header .container nav ul li:hover {
+	color: var(--hover-color);
+}
+
+.icons .cart::after {
+	content: "2";
+	position: relative;
+	top: -19px;
+	left: 2px;
+	background-color: var(--hover-color);
+	color: white;
+	padding: 2px 4px;
+	font-size: 10px;
+}
+
+/* search_modal */
+.search_modal {
+	position: fixed;
+	bottom: 100%;
+	left: 0;
+	right: 0;
+	width: 100%;
+	height: 0;
+	background-color: rgba(241, 241, 241, 0.603);
+	z-index: 1001;
+	opacity: 0;
+	visibility: hidden;
+}
+
+.search_modal .box {
+	position: relative;
+	top: 50%;
+	transform: translate(0, -50%);
+	margin: auto;
+	background-color: white;
+	padding: 30px;
+	border: 1px solid var(--text-gray);
+	max-width: 70%;
+	display: flex;
+	align-items: center;
+}
+
+.search_modal .box button {
+	padding: 0;
+	margin: 0;
+	border: none;
+	box-shadow: none;
+	background-color: transparent;
+	font-size: 25px;
+	width: fit-content;
+	margin-right: 20px;
+	color: var(--text-color);
+}
+
+.search_modal .box button:hover {
+	color: var(--hover-color);
+}
+
+.search_modal .box button::before {
+	background-color: transparent;
+}
+
+.search_modal .box input {
+	width: 100%;
+	padding-left: 10px;
+	font-size: 22px;
+}
+
+.search_modal .box input::placeholder {
+	font-size: 22px;
+}
+
+.search_modal .box label {
+	position: absolute;
+	top: -40px;
+	right: 0px;
+	font-size: 25px;
+	cursor: pointer;
+	color: var(--text-color);
+}
+
+.search_modal .box label:hover {
+	color: var(--hover-color);
+}
+
+#search:checked~.search_modal {
+	opacity: 1;
+	visibility: visible;
+	bottom: 0;
+	height: 100%;
+}
+
+/* home section */
+.home .container div {
+	height: calc(100vh - 60px);
+	background-image: url('img/hero/h1_hero2.png');
+	background-position: center center;
+	background-size: cover;
+	color: white;
+	overflow: hidden;
+}
+
+.home .container div h1 {
+	font-size: clamp(2.8rem, 10vw, 5rem);
+	text-transform: uppercase;
+	font-family: "Playfair Display", serif;
+	text-align: center;
+}
+
+/* product_categories */
+.product_categories .container {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+	gap: 20px;
+}
+
+.product_categories .container div {
+	position: relative;
+	overflow: hidden;
+}
+
+.product_categories .container div img {
+	width: 100%;
+}
+
+.product_categories .container div .overlay {
+    width: 100%;
+    height: 0;
+    position: absolute;
+    /* من الاسفل الي الاعلي */
+    top: 100%; left: 0; right: 0; bottom: 0;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: space-between;
+	overflow: hidden;
+}
+
+.product_categories .container div:hover .overlay {
+	opacity: 1;
+	top: 34%;
+	height: 65%;
+}
+
+.product_categories .container div .overlay p {
+	background-color: rgba(0, 0, 0, 0.411);
+	color: white;
+	width: 100%;
+	text-align: center;
+	padding: 25px;
+	text-transform: uppercase;
+	font-size: 27px;
+	font-family: "Playfair Display", serif;
+}
+
+/* shop_now */
+.shop_now .container {
+	text-align: center;
+	overflow: hidden;
+}
+
+.shop_now .container .products {
+	padding: 30px 0;
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+	gap: 20px;
+}
+
+.shop_now .container .products div {
+	display: flex;
+	align-items: center;
+	flex-direction: column;
+	background-color: white;
+	border: 1px solid var(--product-gray);
+	padding-bottom: 25px;
+}
+
+.shop_now .container .products div:hover {
+	box-shadow: rgba(0, 0, 0, 0.1) 0px 10px 15px -3px, rgba(0, 0, 0, 0.05) 0px 4px 6px -2px;
+}
+
+.shop_now .container .products div:hover a {
+	text-decoration: 2px underline var(--text-color);
+}
+
+.shop_now .container .products div img {
+	width: 100%;
+}
+
+.shop_now .container .products div a {
+	padding: 10px;
+	font-size: 22px;
+	color: var(--text-color);
+}
+
+.shop_now .container .products div p i {
+	padding: 3px;
+	padding-bottom: 10px;
+	color: orange;
+}
+
+/* about */
+.about .container div {
+	height: 100vh;
+	background-image: url("img/gallery/section_bg01.png");
+	background-size: cover;
+	background-position: center center;
+	color: white;
+}
+
+/* established_fact */
+.established_fact .container {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+	gap: 20px;
+}
+
+.established_fact .container .box {
+	position: relative;
+	overflow: hidden;
+	aspect-ratio: 1 / .8;
+}
+
+.established_fact .container .box img {
+	width: 100%;
+	height: 100%;
+}
+
+.established_fact .container .box:hover img {
+	scale: 1.1;
+}
+
+.established_fact .container .box div {
+	position: absolute;
+	top: 70%;
+	left: 5%;
+	transform: translateY(-70%);
+}
+
+.established_fact .container .box div h3 {
+	font-size: 30px;
+	color: white;
+}
+
+/* features */
+.features .container .parent {
+	background-color: #eee;
+	margin-top: 30px;
+	padding: 60px 15px;
+	display: flex;
+	justify-content: space-between;
+	gap: 20px;
+	flex-wrap: wrap;
+}
+
+.features .container .parent div {
+	text-align: center;
+}
+
+.features .container .parent div i {
+	font-size: 50px;
+	color: var(--hover-color);
+}
+
+.features .container .parent div p {
+	padding: 15px 0;
+	font-size: 18px;
+}
+
+.features .container .parent div small {
+	color: var(--text-gray);
+}
+
+/* footer */
+footer .container .content {
+	background-color: #1d2547;
+	padding: 60px 15px;
+	color: var(--product-gray);
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+	gap: 30px;
+	align-items: baseline;
+}
+
+footer .container .content .logo a {
+	display: block;
+	color: white;
+	font-family: "Playfair Display", serif;
+	font-size: 30px;
+}
+
+footer .container .content .logo a strong {
+	font-family: "Playfair Display", serif;
+}
+
+footer .container .content div span {
+	display: block;
+	padding-top: 20px;
+	padding-bottom: 50px;
+	line-height: 1.6;
+}
+
+footer .container .content div .social a {
+	color: var(--product-gray);
+	font-size: 18px;
+	margin-right: 10px;
+	border: 1px solid var(--product-gray);
+	border-radius: 50%;
+	width: 35px;
+	height: 35px;
+	display: inline-grid;
+	place-items: center;
+}
+
+footer .container .content div .social a:hover {
+	color: var(--hover-color);
+	border: 1px solid var(--hover-color);
+}
+
+footer .container .content div p {
+	font-size: 18px;
+	color: white;
+	padding-bottom: 20px;
+}
+
+footer .container .content .links a {
+	display: block;
+	padding: 5px 0;
+	color: var(--product-gray);
+	font-size: 15px;
+}
+
+footer .container .content .links a:hover {
+	color: var(--hover-color);
+	text-decoration: underline;
+}
+
+article .container div {
+	background-color: #1d2547;
+	text-align: center;
+	padding-bottom: 20px;
+	color: white;
+}
+
+/* about-2 */
+.about-2 .container p {
+	font-size: 18px;
+	text-align: center;
+	padding: 25px 0;
+}
+
+.about-2 .container img {
+	max-width: 100%;
+}
+
+.about-2 .container img ~ h2 {
+	padding-top: 40px;
+}
+
+/* contact */
+.contact .container {
+	display: grid;
+	place-items: center;
+}
+.contact .container form {
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+	padding-top: 25px;
+	width: 60%;
+}
+
+.contact .container form div {
+	display: flex;
+	gap: 20px;
+}
+
+.contact .container form input, textarea {
+	border: 1px solid var(--product-gray);
+	padding: 16px 10px;
+	width: 100%;
+	resize: vertical;
+}
+
+.contact .container form input:focus, textarea:focus {
+	border: 1px solid var(--hover-color);
+}
